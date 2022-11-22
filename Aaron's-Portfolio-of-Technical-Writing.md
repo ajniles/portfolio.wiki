@@ -16,7 +16,7 @@ Applied to sound, oscillators, or waveforms, are audio signals that move back an
 
 ![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
 
-The names of the individual oscillators relate to how they react over time.
+The names of the individual oscillators relate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the teeth of a saw.
 
 ## What Is An LFO?
 
