@@ -5,7 +5,12 @@ LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sou
 
 But what are LFOs? 
 
-The term oscillation is used to describe the steady movement of something back and forth. 
+The term oscillation is used to describe the steady movement of something back and forth. Oscillators, or waveforms, are the primary sound generators. The most common types of oscillators are:
+
+* Saw wave
+* Sine wave
+* Square wave
+* Triangle wave
 
 Like oscillators, LFOs generate signal using waveforms. But unlike oscillato
 
