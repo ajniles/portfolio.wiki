@@ -5,9 +5,9 @@ LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sou
 
 ## What Is An Oscillator? 
 
-The term oscillation is used to describe the steady movement of something back and forth. Imagine a game of professional table tennis. As the ball is hit back and forth between two players, it oscillates from one paddle to another. As soon as one player fails to return the ball, the game comes to a sudden halt. The movement of energy is lost. Oscillation stops.
+The term oscillation is used to describe the steady movement of something back and forth. Imagine a game of professional table tennis. As the ball is hit back and forth between two players, it oscillates from one paddle to another. As soon as one player fails to return the ball, the game comes to a sudden halt. The movement of energy is lost. Oscillation stops. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. 
 
-Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Oscillators are the building blocks of sound, as the primary sound generators. The most common types of oscillators are:
+As the primary sound generators, oscillators are the building blocks of sound. The most common types of oscillators are:
 
 * Sine wave
 * Square wave
