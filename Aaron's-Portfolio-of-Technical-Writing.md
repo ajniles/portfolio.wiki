@@ -1,7 +1,7 @@
-# How to Use a Low Frequency Oscillator (LFO) to Modulate Modulate Pitch
+# How to Use an LFO (Low Frequency Oscillator) to Modulate Modulate Pitch
 ## Modulating Pitch With An LFO
 
-A Low Frequency Oscillators (LFO) can be used to modulate pitch on both digital and analogue synths.
+LFOs (Low Frequency Oscillators) can be used to modulate pitch on both digital and analogue synths.
 
 | col 1 | col 2 | col 3 |
 --- | --- | --- 
