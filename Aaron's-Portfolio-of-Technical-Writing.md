@@ -5,14 +5,14 @@ LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sou
 
 ## What Is An Oscillator? 
 
-The term oscillation is used to describe the steady movement of something back and forth. As an example, think of the migratory patterns of birds. Every year birds that nest in the Northern Hemisphere migrate north in the Spring and south when Winter is approaching. These birds are oscillating back and forth between the north and the south. 
+The term oscillation is used to describe the steady movement of something back and forth. Imagine a game of professional table tennis. As the ball is hit back and forth between two players, it oscillates from one paddle to another. As soon as one player fails to return the ball, the game comes to a sudden halt. The movement of energy is lost. Oscillation stops.
 
 Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Oscillators are the building blocks of sound, as the primary sound generators. The most common types of oscillators are:
 
 * Sine wave
 * Square wave
 * Triangle wave
-* Saw wave
+* Saw wave (Sawtooth)
 
 ![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
 
