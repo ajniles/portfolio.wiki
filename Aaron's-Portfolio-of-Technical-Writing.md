@@ -16,11 +16,13 @@ Applied to sound, oscillators, or waveforms, are audio signals that move back an
 
 ![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
 
-The names of the individual oscillators relate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the teeth of a saw.
+The names of the individual oscillators relate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the teeth of a saw. 
+
+The shape of an oscillator has a direct effect on how it is heard. This shape, and the the sound the oscillator generates, can be altered in various ways. One of the primary ways it can be altered is through the use of an LFO.
 
 ## What Is An LFO?
 
-Like oscillators, LFOs generate signal using waveforms. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter it. If we return to our migration example, imagine that a flock of birds stops in the same park every year to rest on their way south. But one year a strip mall is built where the park used to be.
+Like oscillators, LFOs generate signal using waveforms. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter it. If we return to our table tennis example, imagine that midway through .
 
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
 
