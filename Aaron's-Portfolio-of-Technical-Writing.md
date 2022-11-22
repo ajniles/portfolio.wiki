@@ -20,7 +20,7 @@ The names of the individual oscillators relate to how they react over time.
 
 ## What Is An LFO?
 
-Like oscillators, LFOs generate signal using waveforms. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter it. 
+Like oscillators, LFOs generate signal using waveforms. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter it. If we return to our migration example, imagine that a flock of birds stops in the same park every year to rest on their way south. But one year a strip mall is built where the park used to be.
 
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
 
