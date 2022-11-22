@@ -3,7 +3,7 @@
 
 LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sound in virtually limitless ways. But before we dive into 
 
-## What are LFOs? 
+## What Is An Oscillator? 
 
 The term oscillation is used to describe the steady movement of something back and forth. Oscillators, or waveforms, are the building blocks of sound, as they are the primary sound generators. The most common types of oscillators are:
 
@@ -15,6 +15,8 @@ The term oscillation is used to describe the steady movement of something back a
 The names of the individual oscillators relate to how they react over time.
 
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
+
+## What Is An LFO?
 
 Like oscillators, LFOs generate signal using waveforms. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter it. 
 
