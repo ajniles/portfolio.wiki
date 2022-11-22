@@ -12,6 +12,8 @@ The term oscillation is used to describe the steady movement of something back a
 * Square wave
 * Triangle wave
 
+![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
+
 The names of the individual oscillators relate to how they react over time.
 
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
