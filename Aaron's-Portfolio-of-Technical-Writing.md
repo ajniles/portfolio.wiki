@@ -10,7 +10,7 @@ LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sou
 
 ## What Is An Oscillator? 
 
-The term oscillation is used to describe the steady movement of something back and forth. Imagine a game of professional table tennis. As the ball is hit back and forth between two players, it oscillates from one paddle to another. As soon as one player fails to return the ball, the game comes to a sudden halt. The movement of energy is lost. Oscillation stops. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. 
+The term oscillation is used to describe the steady movement of something back and forth. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon as one player fails to return the ball, the game comes to a sudden halt. The movement of energy is lost. Oscillation stops. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. 
 
 As the primary sound generators, oscillators are the building blocks of sound. The most common types of oscillators are:
 
@@ -27,7 +27,7 @@ The shape of an oscillator has a direct effect on how it is heard. This shape, a
 
 ## What Is An LFO?
 
-Like oscillators, LFOs generate signal using waveforms. They even behave like oscillators. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter or modulate a pre-existing one. If we return to our table tennis example, imagine that midway through a match the ping pong ball is replaced with a rubber one. The effects would be immediately obvious. The rhythm and pacing of the oscillation between the two players would change drastically. 
+Like oscillators, LFOs generate signal using waveforms. They even behave like oscillators. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter or modulate a pre-existing one. If we return to our table tennis example, imagine that midway through a match the hollow ball is filled with water. The effects would be immediately obvious. The rhythm and pacing of the ball's oscillation between the two players would change drastically. 
 
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
 
