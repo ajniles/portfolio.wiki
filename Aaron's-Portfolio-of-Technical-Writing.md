@@ -1,4 +1,8 @@
 # How to Use an LFO (Low Frequency Oscillator) to Modulate Modulate Pitch
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [What Is An Oscillator](#What-Is-An-Oscillator)
+
 ## Introduction
 
 LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sound in virtually limitless ways. But before we dive into 
