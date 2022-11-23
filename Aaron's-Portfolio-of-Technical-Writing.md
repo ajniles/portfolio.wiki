@@ -1,7 +1,7 @@
 # How to Use an LFO (Low Frequency Oscillator) to Modulate Modulate Pitch
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [What Is An Oscillator](#What-Is-An-Oscillator)
+2. [What Is An Oscillator?](#What-Is-An-Oscillator)
 3. [What Is An LFO?](#What-Is-An-LFO)
 4. [Modulating Pitch With An LFO](#Modulating-Pitch-With-An-LFO)
 
