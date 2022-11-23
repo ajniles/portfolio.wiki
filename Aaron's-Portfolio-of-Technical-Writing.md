@@ -7,11 +7,11 @@
 
 ## Introduction
 
-This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into the , 
+This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into LFOs and pitch modulation, we first need to clarify what we mean by the term "oscillator" and the principle of oscillation.
 
 ## What Is An Oscillator? 
 
-The term oscillation is used to describe the steady movement of something back and forth. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon the ball stops being hit, oscillation stops.  
+The term oscillation is used to describe the repeated movement of something from a starting point to an end point and back again. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon the ball stops being hit, oscillation stops.  
 
 Oscillators, the primary sound generators, are the building blocks of sound. The most common types of oscillators are:
 
