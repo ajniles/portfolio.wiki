@@ -29,6 +29,8 @@ The shape of an oscillator has a direct effect on how it is heard. This shape, a
 
 Like oscillators, LFOs generate signal using waveforms. They even behave like oscillators. But unlike oscillators, LFOs are inaudible. Their primary function is therefore not to generate sound, but to alter or modulate a pre-existing one. If we return to our table tennis example, imagine that midway through a match the hollow ball is filled with water. The effects would be immediately obvious. The rhythm and pacing of the ball's oscillation between the two players would change drastically. 
 
+LFOs 
+
 ![Image of a Low Frequency Oscillator](https://github.com/ajniles/portfolio-aaron/blob/main/LFO.jpeg)
 
 ## Modulating Pitch With An LFO
