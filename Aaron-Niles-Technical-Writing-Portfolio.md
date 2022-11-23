@@ -22,7 +22,7 @@ Oscillators, the primary sound generators, are the building blocks of sound. The
 
 ![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
 
-The names of the individual oscillators relate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the teeth of a saw. 
+The names of the individual oscillators relate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the sharp edges of a saw. 
 
 The shape of an oscillator has a direct effect on how it is heard. This shape, and the the sound the oscillator generates, can be altered in various ways. One of the primary ways it can be altered is through the use of an LFO.
 
