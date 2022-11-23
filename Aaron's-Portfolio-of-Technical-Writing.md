@@ -2,6 +2,7 @@
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [What Is An Oscillator](#What-Is-An-Oscillator)
+3. [What Is An LFO?](#What-Is-An-LFO)
 
 ## Introduction
 
