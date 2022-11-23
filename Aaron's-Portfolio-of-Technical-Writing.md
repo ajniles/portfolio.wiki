@@ -7,7 +7,7 @@
 
 ## Introduction
 
-LFOs (Low Frequency Oscillators) can be used to modulate the parameters of a sound in virtually limitless ways. But before we dive into 
+This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into the , 
 
 ## What Is An Oscillator? 
 
