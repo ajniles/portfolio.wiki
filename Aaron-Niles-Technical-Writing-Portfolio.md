@@ -7,7 +7,7 @@
 
 ## Introduction
 
-This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into LFOs and pitch modulation, we first need to clarify what we mean by the term "oscillator" and the principle of oscillation.
+This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into LFOs and pitch modulation, we first need to understand what is meant by the term "oscillator" and the principle of oscillation.
 
 ## What Is An Oscillator? 
 
