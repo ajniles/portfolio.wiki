@@ -1,4 +1,4 @@
-# How to Use an LFO (Low Frequency Oscillator) to Modulate Modulate Pitch
+# How to Use an LFO (Low Frequency Oscillator) to Modulate Pitch
 
 ## Summary
 
