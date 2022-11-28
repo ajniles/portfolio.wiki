@@ -20,7 +20,7 @@ Oscillators, the primary sound generators, are the building blocks of sound. The
 
 ![Table of the Four Primary Waveforms](https://github.com/ajniles/portfolio-aaron/blob/main/Waveforms.svg.png)
 
-The term oscillation is used to describe the repeated movement of something from a starting point to an end point and back again. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon the ball stops being hit, oscillation stops.  
+The term oscillation is used to describe the repeated movement of something from a starting point to an end point and back again. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon as one player stops hitting the ball, oscillation stops.  
 
 The names of the individual oscillators correlate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the sharp edges of a saw. 
 
