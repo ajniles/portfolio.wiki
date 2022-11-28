@@ -1,4 +1,4 @@
-# How to Use an LFO (Low Frequency Oscillator) to Modulate Pitch in Dune 2
+# How to Modulate Pitch With an LFO (Low-Frequency Oscillator) In Synapse Audio's Dune 2
 
 ## Summary
 
