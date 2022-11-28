@@ -2,7 +2,7 @@
 
 ## Summary
 
-This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator. But before we dive into LFOs and pitch modulation, we first need to understand what we mean by the term "oscillator" and the principle of oscillation.
+This article explains how to use an LFO (Low-Frequency Oscillator) to modulate the pitch of a host oscillator in Synapse Audio's Dune 2. But before we dive into LFOs and pitch modulation, we first need to understand what we mean by the term "oscillator" and the principle of oscillation.
 
 ##  Table of Contents
 1. [What Is An Oscillator?](#What-Is-An-Oscillator)
