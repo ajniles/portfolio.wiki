@@ -38,6 +38,6 @@ In similar fashion, an LFO acts an external force which is applied to an oscilla
 
 ## Modulating Pitch With An LFO
 
-| col 1 | col 2 | col 3 |
+| col 1 | col 2 | 
 --- | --- | --- 
-| col1 text | col2 text | col3 text |
+| col1 text | col2 text | 
