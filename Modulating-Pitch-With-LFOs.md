@@ -38,6 +38,7 @@ In similar fashion, an LFO acts an external force which is applied to an oscilla
 
 ## Modulating Pitch With An LFO
 
-| col 1 | col 2 | 
---- | --- | --- 
-| col1 text | col2 text | 
+| **Step 1** | **Open Dune 2 in your DAW** | 
+--- | --- |
+| **Step 2** | **Load Initialize Patch** | 
+| **Step 3** | **Click on Mod Matrix Tab** |
