@@ -22,8 +22,6 @@ Oscillators, the primary sound generators, are the building blocks of sound. The
 
 The term oscillation is used to describe the repeated movement of something from a starting point to an end point and back again. Applied to sound, oscillators, or waveforms, are audio signals that move back and forth continuously and steadily. Imagine a game of professional table tennis. As the ball is hit between two players, it oscillates from one paddle to another. As soon as one player stops hitting the ball, oscillation stops.  
 
-The names of the individual oscillators correlate to how they react over time. As an example, a saw wave, or sawtooth, is named that way because its extreme edges resemble the sharp edges of a saw. 
-
 The shape of an oscillator has a direct effect on how it is heard. This shape, and the the sound the oscillator generates, can be altered in various ways. One of the primary ways it can be altered is through the use of an LFO.
 
 ## What Is An LFO?
